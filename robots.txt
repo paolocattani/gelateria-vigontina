@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://paolocattani.github.io/gelateria-vigontina/sitemap.xml
